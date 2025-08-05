@@ -1,0 +1,27 @@
+{
+  "moqadri": {
+    "username": "moqadri",
+    "passwordHash": "DefaultPassword123_hashed",
+    "role": "admin",
+    "name": "Mo Qadri",
+    "initials": "MQ",
+    "email": "mo.qadri@example.com",
+    "loginAttempts": 0,
+    "isLocked": false,
+    "passwordLastChanged": "2025-07-23T12:00:00.000Z",
+    "mfaEnabled": false
+  },
+  "abdul": {
+    "username": "abdul",
+    "passwordHash": "Abdul@1234_hashed",
+    "role": "developer",
+    "name": "abdul",
+    "initials": "A",
+    "email": "adbul@123.com",
+    "loginAttempts": 0,
+    "isLocked": false,
+    "passwordLastChanged": "2025-08-04T23:21:50.544Z",
+    "mfaEnabled": false,
+    "mustChangePassword": false
+  }
+}
